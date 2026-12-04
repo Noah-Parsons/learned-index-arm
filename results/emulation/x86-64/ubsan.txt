@@ -1,0 +1,50 @@
+rs-ubsan u32 uniform 300000 | rc=0 | rs u32 uniform n=299987 queries=149995 wrong=0  | ubsan: none
+rs-ubsan u32 clustered 300000 | rc=0 | rs u32 clustered n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u32 dense 300000 | rc=0 | rs u32 dense n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u32 skewed 300000 | rc=0 | rs u32 skewed n=266535 queries=133269 wrong=0  | ubsan: none
+rs-ubsan u32 narrow 300000 | rc=0 | rs u32 narrow n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u64 uniform 300000 | rc=0 | rs u64 uniform n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u64 clustered 300000 | rc=0 | rs u64 clustered n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u64 dense 300000 | rc=0 | rs u64 dense n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u64 skewed 300000 | rc=0 | rs u64 skewed n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u64 narrow 300000 | rc=0 | rs u64 narrow n=300000 queries=150002 wrong=0  | ubsan: none
+cht-ubsan u32 uniform 300000 | rc=0 | cht u32 uniform n=299987 queries=149995 wrong=0  | ubsan: none
+cht-ubsan u32 clustered 300000 | rc=0 | cht u32 clustered n=300000 queries=150002 wrong=0  | ubsan: none
+cht-ubsan u32 dense 300000 | rc=0 | cht u32 dense n=300000 queries=150002 wrong=0  | ubsan: none
+cht-ubsan u32 skewed 300000 | rc=0 | cht u32 skewed n=266535 queries=133269 wrong=0  | ubsan: none
+cht-ubsan u32 narrow 300000 | rc=0 | cht u32 narrow n=300000 queries=150002 wrong=0  | ubsan: none
+cht-ubsan u64 uniform 300000 | rc=0 | cht u64 uniform n=300000 queries=150002 wrong=0  | ubsan: none
+cht-ubsan u64 clustered 300000 | rc=0 | cht u64 clustered n=300000 queries=150002 wrong=0  | ubsan: none
+cht-ubsan u64 dense 300000 | rc=0 | cht u64 dense n=300000 queries=150002 wrong=0  | ubsan: none
+cht-ubsan u64 skewed 300000 | rc=0 | cht u64 skewed n=300000 queries=150002 wrong=0  | ubsan: none
+cht-ubsan u64 narrow 300000 | rc=0 | cht u64 narrow n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-ubsan u32 uniform 300000 | rc=0 | pgm u32 uniform n=299987 queries=149995 wrong=0  | ubsan: none
+pgm-ubsan u32 clustered 300000 | rc=0 | pgm u32 clustered n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-ubsan u32 dense 300000 | rc=0 | pgm u32 dense n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-ubsan u32 skewed 300000 | rc=0 | pgm u32 skewed n=266535 queries=133269 wrong=0  | ubsan: none
+pgm-ubsan u32 narrow 300000 | rc=0 | pgm u32 narrow n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-ubsan u64 uniform 300000 | rc=0 | pgm u64 uniform n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-ubsan u64 clustered 300000 | rc=0 | pgm u64 clustered n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-ubsan u64 dense 300000 | rc=0 | pgm u64 dense n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-ubsan u64 skewed 300000 | rc=0 | pgm u64 skewed n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-ubsan u64 narrow 300000 | rc=0 | pgm u64 narrow n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u32 uniform 300000 | rc=0 | pgm u32 uniform n=299987 queries=149995 wrong=0  | ubsan: none
+pgm-i128-ubsan u32 clustered 300000 | rc=0 | pgm u32 clustered n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u32 dense 300000 | rc=0 | pgm u32 dense n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u32 skewed 300000 | rc=0 | pgm u32 skewed n=266535 queries=133269 wrong=0  | ubsan: none
+pgm-i128-ubsan u32 narrow 300000 | rc=0 | pgm u32 narrow n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u64 uniform 300000 | rc=0 | pgm u64 uniform n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u64 clustered 300000 | rc=0 | pgm u64 clustered n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u64 dense 300000 | rc=0 | pgm u64 dense n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u64 skewed 300000 | rc=0 | pgm u64 skewed n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u64 narrow 300000 | rc=0 | pgm u64 narrow n=300000 queries=150002 wrong=0  | ubsan: none
+alex-ubsan u32 uniform 300000 | rc=0 | alex u32 uniform n=299987 queries=149995 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u32 clustered 300000 | rc=0 | alex u32 clustered n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u32 dense 300000 | rc=0 | alex u32 dense n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u32 skewed 300000 | rc=0 | alex u32 skewed n=266535 queries=133269 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u32 narrow 300000 | rc=0 | alex u32 narrow n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u64 uniform 300000 | rc=0 | alex u64 uniform n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u64 clustered 300000 | rc=0 | alex u64 clustered n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long int'; cast to an unsigned type to negate this value to itself;alex_base.h:79:59: runtime error: -3.64944e+15 is outside the range of representable values of type 'int';
+alex-ubsan u64 dense 300000 | rc=1 | alex u64 dense n=300000 queries=150002 wrong=3107  first: q=17645966263477179396 truth=106500 got=[108544,108544] | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long int'; cast to an unsigned type to negate this value to itself;alex_fanout_tree.h:140:62: runtime error: -nan is outside the range of representable values of type 'int';
+alex-ubsan u64 skewed 300000 | rc=0 | alex u64 skewed n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u64 narrow 300000 | rc=0 | alex u64 narrow n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long int'; cast to an unsigned type to negate this value to itself;

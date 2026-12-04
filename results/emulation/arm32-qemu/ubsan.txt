@@ -1,0 +1,50 @@
+rs-ubsan u32 uniform 300000 | rc=0 | rs u32 uniform n=299987 queries=149995 wrong=0  | ubsan: none
+rs-ubsan u32 clustered 300000 | rc=0 | rs u32 clustered n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u32 dense 300000 | rc=0 | rs u32 dense n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u32 skewed 300000 | rc=0 | rs u32 skewed n=266535 queries=133269 wrong=0  | ubsan: none
+rs-ubsan u32 narrow 300000 | rc=0 | rs u32 narrow n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u64 uniform 300000 | rc=0 | rs u64 uniform n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u64 clustered 300000 | rc=0 | rs u64 clustered n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u64 dense 300000 | rc=0 | rs u64 dense n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u64 skewed 300000 | rc=0 | rs u64 skewed n=300000 queries=150002 wrong=0  | ubsan: none
+rs-ubsan u64 narrow 300000 | rc=0 | rs u64 narrow n=300000 queries=150002 wrong=0  | ubsan: none
+cht-ubsan u32 uniform 300000 | rc=134 |  | ubsan: none
+cht-ubsan u32 clustered 300000 | rc=134 |  | ubsan: none
+cht-ubsan u32 dense 300000 | rc=134 |  | ubsan: none
+cht-ubsan u32 skewed 300000 | rc=134 |  | ubsan: none
+cht-ubsan u32 narrow 300000 | rc=134 |  | ubsan: none
+cht-ubsan u64 uniform 300000 | rc=139 |  | ubsan: none
+cht-ubsan u64 clustered 300000 | rc=139 |  | ubsan: none
+cht-ubsan u64 dense 300000 | rc=1 | cht u64 dense n=300000 queries=150002 wrong=149998  first: q=17645966263477646855 truth=4 got=[294912,294945] | ubsan: cht/builder.h:233:71: runtime error: shift exponent 4294967271 is too large for 64-bit type 'long long unsigned int';cht/builder.h:280:28: runtime error: shift exponent 4294967271 is too large for 64-bit type 'long long unsigned int';cht/builder.h:319:25: runtime error: shift exponent 38 is too large for 32-bit type 'unsigned int';cht/builder.h:322:25: runtime error: shift exponent 38 is too large for 32-bit type 'unsigned int';cht/cht.h:61:27: runtime error: shift exponent 38 is too large for 32-bit type 'unsigned int';
+cht-ubsan u64 skewed 300000 | rc=139 |  | ubsan: none
+cht-ubsan u64 narrow 300000 | rc=1 | cht u64 narrow n=300000 queries=150002 wrong=149999  first: q=3847032 truth=4 got=[293000,293033] | ubsan: cht/builder.h:233:71: runtime error: shift exponent 4294967284 is too large for 64-bit type 'long long unsigned int';cht/builder.h:280:28: runtime error: shift exponent 4294967284 is too large for 64-bit type 'long long unsigned int';cht/builder.h:319:25: runtime error: shift exponent 38 is too large for 32-bit type 'unsigned int';cht/builder.h:322:25: runtime error: shift exponent 38 is too large for 32-bit type 'unsigned int';cht/cht.h:61:27: runtime error: shift exponent 38 is too large for 32-bit type 'unsigned int';
+pgm-ubsan u32 uniform 300000 | not built
+pgm-ubsan u32 clustered 300000 | not built
+pgm-ubsan u32 dense 300000 | not built
+pgm-ubsan u32 skewed 300000 | not built
+pgm-ubsan u32 narrow 300000 | not built
+pgm-ubsan u64 uniform 300000 | not built
+pgm-ubsan u64 clustered 300000 | not built
+pgm-ubsan u64 dense 300000 | not built
+pgm-ubsan u64 skewed 300000 | not built
+pgm-ubsan u64 narrow 300000 | not built
+pgm-i128-ubsan u32 uniform 300000 | rc=0 | pgm u32 uniform n=299987 queries=149995 wrong=0  | ubsan: none
+pgm-i128-ubsan u32 clustered 300000 | rc=0 | pgm u32 clustered n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u32 dense 300000 | rc=0 | pgm u32 dense n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u32 skewed 300000 | rc=0 | pgm u32 skewed n=266535 queries=133269 wrong=0  | ubsan: none
+pgm-i128-ubsan u32 narrow 300000 | rc=0 | pgm u32 narrow n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u64 uniform 300000 | rc=0 | pgm u64 uniform n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u64 clustered 300000 | rc=1 | pgm u64 clustered n=300000 queries=150002 wrong=74980  first: q=3449879521590910114 truth=57000 got=[55967,56001] | ubsan: pgm/pgm_index.hpp:259:32: runtime error: 1.32472e+16 is outside the range of representable values of type 'unsigned int';
+pgm-i128-ubsan u64 dense 300000 | rc=0 | pgm u64 dense n=300000 queries=150002 wrong=0  | ubsan: pgm/pgm_index.hpp:259:32: runtime error: 8.0082e+17 is outside the range of representable values of type 'unsigned int';
+pgm-i128-ubsan u64 skewed 300000 | rc=0 | pgm u64 skewed n=300000 queries=150002 wrong=0  | ubsan: none
+pgm-i128-ubsan u64 narrow 300000 | rc=0 | pgm u64 narrow n=300000 queries=150002 wrong=0  | ubsan: pgm/pgm_index.hpp:259:32: runtime error: 2.71966e+18 is outside the range of representable values of type 'unsigned int';
+alex-ubsan u32 uniform 300000 | rc=0 | alex u32 uniform n=299987 queries=149995 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u32 clustered 300000 | rc=0 | alex u32 clustered n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u32 dense 300000 | rc=0 | alex u32 dense n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u32 skewed 300000 | rc=0 | alex u32 skewed n=266535 queries=133269 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u32 narrow 300000 | rc=0 | alex u32 narrow n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u64 uniform 300000 | rc=0 | alex u64 uniform n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u64 clustered 300000 | rc=0 | alex u64 clustered n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long long int'; cast to an unsigned type to negate this value to itself;alex_base.h:79:59: runtime error: 5.69306e+15 is outside the range of representable values of type 'int';
+alex-ubsan u64 dense 300000 | rc=1 | alex u64 dense n=300000 queries=150002 wrong=3100  first: q=17645966263477666819 truth=19968 got=[22013,22013] | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long long int'; cast to an unsigned type to negate this value to itself;alex_fanout_tree.h:140:62: runtime error: nan is outside the range of representable values of type 'int';
+alex-ubsan u64 skewed 300000 | rc=0 | alex u64 skewed n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long long int'; cast to an unsigned type to negate this value to itself;
+alex-ubsan u64 narrow 300000 | rc=0 | alex u64 narrow n=300000 queries=150002 wrong=0  | ubsan: alex_base.h:170:18: runtime error: negation of -9223372036854775808 cannot be represented in type 'long long int'; cast to an unsigned type to negate this value to itself;

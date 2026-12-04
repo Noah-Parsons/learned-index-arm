@@ -1,0 +1,11 @@
+--- a/include/rs/builder.h	2026-12-03 17:43:25.687239060 -0700
++++ b/include/rs/builder.h	2026-12-03 17:46:43.808531714 -0700
+@@ -67,7 +67,7 @@
+   }
+   // KeyType == uint64_t.
+   static size_t GetNumShiftBits(uint64_t diff, size_t num_radix_bits) {
+-    const uint32_t clzl = __builtin_clzl(diff);
++    const uint32_t clzl = __builtin_clzll(diff);
+     if ((64 - clzl) < num_radix_bits) return 0;
+     return 64 - num_radix_bits - clzl;
+   }

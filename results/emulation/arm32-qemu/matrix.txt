@@ -1,0 +1,180 @@
+rs u32 uniform 300000 | rc=0 | rs u32 uniform n=299987 queries=149995 wrong=0 search_ns=517.1
+rs u32 uniform 1048576 | rc=0 | rs u32 uniform n=1048457 queries=524231 wrong=0 search_ns=624.4
+rs u32 clustered 300000 | rc=0 | rs u32 clustered n=300000 queries=150002 wrong=0 search_ns=453.5
+rs u32 clustered 1048576 | rc=0 | rs u32 clustered n=1048576 queries=524290 wrong=0 search_ns=710.8
+rs u32 dense 300000 | rc=0 | rs u32 dense n=300000 queries=150002 wrong=0 search_ns=699.1
+rs u32 dense 1048576 | rc=0 | rs u32 dense n=1048576 queries=524290 wrong=0 search_ns=760.5
+rs u32 skewed 300000 | rc=0 | rs u32 skewed n=266535 queries=133269 wrong=0 search_ns=403.9
+rs u32 skewed 1048576 | rc=0 | rs u32 skewed n=761117 queries=380561 wrong=0 search_ns=502.3
+rs u32 narrow 300000 | rc=0 | rs u32 narrow n=300000 queries=150002 wrong=0 search_ns=449.5
+rs u32 narrow 1048576 | rc=0 | rs u32 narrow n=1048576 queries=524290 wrong=0 search_ns=650.7
+rs u64 uniform 300000 | rc=0 | rs u64 uniform n=300000 queries=150002 wrong=0 search_ns=1088.0
+rs u64 uniform 1048576 | rc=0 | rs u64 uniform n=1048576 queries=524290 wrong=0 search_ns=567.0
+rs u64 clustered 300000 | rc=0 | rs u64 clustered n=300000 queries=150002 wrong=0 search_ns=480.3
+rs u64 clustered 1048576 | rc=0 | rs u64 clustered n=1048576 queries=524290 wrong=0 search_ns=529.5
+rs u64 dense 300000 | rc=0 | rs u64 dense n=300000 queries=150002 wrong=0 search_ns=486.9
+rs u64 dense 1048576 | rc=0 | rs u64 dense n=1048576 queries=524290 wrong=0 search_ns=709.7
+rs u64 skewed 300000 | rc=0 | rs u64 skewed n=300000 queries=150002 wrong=0 search_ns=501.4
+rs u64 skewed 1048576 | rc=0 | rs u64 skewed n=1048576 queries=524290 wrong=0 search_ns=499.6
+rs u64 narrow 300000 | rc=0 | rs u64 narrow n=300000 queries=150002 wrong=0 search_ns=709.4
+rs u64 narrow 1048576 | rc=0 | rs u64 narrow n=1048576 queries=524290 wrong=0 search_ns=650.4
+rs-fixed u32 uniform 300000 | rc=0 | rs u32 uniform n=299987 queries=149995 wrong=0 search_ns=406.8
+rs-fixed u32 uniform 1048576 | rc=0 | rs u32 uniform n=1048457 queries=524231 wrong=0 search_ns=401.0
+rs-fixed u32 clustered 300000 | rc=0 | rs u32 clustered n=300000 queries=150002 wrong=0 search_ns=413.9
+rs-fixed u32 clustered 1048576 | rc=0 | rs u32 clustered n=1048576 queries=524290 wrong=0 search_ns=388.6
+rs-fixed u32 dense 300000 | rc=0 | rs u32 dense n=300000 queries=150002 wrong=0 search_ns=453.9
+rs-fixed u32 dense 1048576 | rc=0 | rs u32 dense n=1048576 queries=524290 wrong=0 search_ns=416.7
+rs-fixed u32 skewed 300000 | rc=0 | rs u32 skewed n=266535 queries=133269 wrong=0 search_ns=401.2
+rs-fixed u32 skewed 1048576 | rc=0 | rs u32 skewed n=761117 queries=380561 wrong=0 search_ns=428.8
+rs-fixed u32 narrow 300000 | rc=0 | rs u32 narrow n=300000 queries=150002 wrong=0 search_ns=391.1
+rs-fixed u32 narrow 1048576 | rc=0 | rs u32 narrow n=1048576 queries=524290 wrong=0 search_ns=386.5
+rs-fixed u64 uniform 300000 | rc=0 | rs u64 uniform n=300000 queries=150002 wrong=0 search_ns=440.3
+rs-fixed u64 uniform 1048576 | rc=0 | rs u64 uniform n=1048576 queries=524290 wrong=0 search_ns=537.0
+rs-fixed u64 clustered 300000 | rc=0 | rs u64 clustered n=300000 queries=150002 wrong=0 search_ns=435.4
+rs-fixed u64 clustered 1048576 | rc=0 | rs u64 clustered n=1048576 queries=524290 wrong=0 search_ns=720.2
+rs-fixed u64 dense 300000 | rc=0 | rs u64 dense n=300000 queries=150002 wrong=0 search_ns=481.7
+rs-fixed u64 dense 1048576 | rc=0 | rs u64 dense n=1048576 queries=524290 wrong=0 search_ns=511.3
+rs-fixed u64 skewed 300000 | rc=0 | rs u64 skewed n=300000 queries=150002 wrong=0 search_ns=535.6
+rs-fixed u64 skewed 1048576 | rc=0 | rs u64 skewed n=1048576 queries=524290 wrong=0 search_ns=510.2
+rs-fixed u64 narrow 300000 | rc=0 | rs u64 narrow n=300000 queries=150002 wrong=0 search_ns=735.7
+rs-fixed u64 narrow 1048576 | rc=0 | rs u64 narrow n=1048576 queries=524290 wrong=0 search_ns=578.9
+cht u32 uniform 300000 | rc=134 | CRASHED (signal 6): lder(KeyType, KeyType, size_t, size_t, bool, bool) [with KeyType = unsigned int; size_t = unsigned int]: Assertion `lg >= log_num_bins_' failed. qemu: uncaught target signal 6 (Aborted) - core dumped 
+cht u32 uniform 1048576 | rc=134 | CRASHED (signal 6): lder(KeyType, KeyType, size_t, size_t, bool, bool) [with KeyType = unsigned int; size_t = unsigned int]: Assertion `lg >= log_num_bins_' failed. qemu: uncaught target signal 6 (Aborted) - core dumped 
+cht u32 clustered 300000 | rc=134 | CRASHED (signal 6): lder(KeyType, KeyType, size_t, size_t, bool, bool) [with KeyType = unsigned int; size_t = unsigned int]: Assertion `lg >= log_num_bins_' failed. qemu: uncaught target signal 6 (Aborted) - core dumped 
+cht u32 clustered 1048576 | rc=134 | CRASHED (signal 6): lder(KeyType, KeyType, size_t, size_t, bool, bool) [with KeyType = unsigned int; size_t = unsigned int]: Assertion `lg >= log_num_bins_' failed. qemu: uncaught target signal 6 (Aborted) - core dumped 
+cht u32 dense 300000 | rc=134 | CRASHED (signal 6): lder(KeyType, KeyType, size_t, size_t, bool, bool) [with KeyType = unsigned int; size_t = unsigned int]: Assertion `lg >= log_num_bins_' failed. qemu: uncaught target signal 6 (Aborted) - core dumped 
+cht u32 dense 1048576 | rc=134 | CRASHED (signal 6): lder(KeyType, KeyType, size_t, size_t, bool, bool) [with KeyType = unsigned int; size_t = unsigned int]: Assertion `lg >= log_num_bins_' failed. qemu: uncaught target signal 6 (Aborted) - core dumped 
+cht u32 skewed 300000 | rc=134 | CRASHED (signal 6): lder(KeyType, KeyType, size_t, size_t, bool, bool) [with KeyType = unsigned int; size_t = unsigned int]: Assertion `lg >= log_num_bins_' failed. qemu: uncaught target signal 6 (Aborted) - core dumped 
+cht u32 skewed 1048576 | rc=134 | CRASHED (signal 6): lder(KeyType, KeyType, size_t, size_t, bool, bool) [with KeyType = unsigned int; size_t = unsigned int]: Assertion `lg >= log_num_bins_' failed. qemu: uncaught target signal 6 (Aborted) - core dumped 
+cht u32 narrow 300000 | rc=134 | CRASHED (signal 6): lder(KeyType, KeyType, size_t, size_t, bool, bool) [with KeyType = unsigned int; size_t = unsigned int]: Assertion `lg >= log_num_bins_' failed. qemu: uncaught target signal 6 (Aborted) - core dumped 
+cht u32 narrow 1048576 | rc=134 | CRASHED (signal 6): lder(KeyType, KeyType, size_t, size_t, bool, bool) [with KeyType = unsigned int; size_t = unsigned int]: Assertion `lg >= log_num_bins_' failed. qemu: uncaught target signal 6 (Aborted) - core dumped 
+cht u64 uniform 300000 | rc=139 | CRASHED (signal 11): qemu: uncaught target signal 11 (Segmentation fault) - core dumped 
+cht u64 uniform 1048576 | rc=139 | CRASHED (signal 11): qemu: uncaught target signal 11 (Segmentation fault) - core dumped 
+cht u64 clustered 300000 | rc=139 | CRASHED (signal 11): qemu: uncaught target signal 11 (Segmentation fault) - core dumped 
+cht u64 clustered 1048576 | rc=139 | CRASHED (signal 11): qemu: uncaught target signal 11 (Segmentation fault) - core dumped 
+cht u64 dense 300000 | rc=1 | cht u64 dense n=300000 queries=150002 wrong=149998 search_ns=55.0 first: q=17645966263477646855 truth=4 got=[294912,294945]
+cht u64 dense 1048576 | rc=1 | cht u64 dense n=1048576 queries=524290 wrong=524287 search_ns=26.8 first: q=17645966263477646855 truth=4 got=[1032192,1032225]
+cht u64 skewed 300000 | rc=139 | CRASHED (signal 11): qemu: uncaught target signal 11 (Segmentation fault) - core dumped 
+cht u64 skewed 1048576 | rc=139 | CRASHED (signal 11): qemu: uncaught target signal 11 (Segmentation fault) - core dumped 
+cht u64 narrow 300000 | rc=1 | cht u64 narrow n=300000 queries=150002 wrong=149999 search_ns=33.6 first: q=3847032 truth=4 got=[293000,293033]
+cht u64 narrow 1048576 | rc=1 | cht u64 narrow n=1048576 queries=524290 wrong=524287 search_ns=34.3 first: q=3274325 truth=4 got=[1033576,1033609]
+cht-fixed u32 uniform 300000 | rc=0 | cht u32 uniform n=299987 queries=149995 wrong=0 search_ns=31.2
+cht-fixed u32 uniform 1048576 | rc=0 | cht u32 uniform n=1048457 queries=524231 wrong=0 search_ns=26.1
+cht-fixed u32 clustered 300000 | rc=0 | cht u32 clustered n=300000 queries=150002 wrong=0 search_ns=33.8
+cht-fixed u32 clustered 1048576 | rc=0 | cht u32 clustered n=1048576 queries=524290 wrong=0 search_ns=41.0
+cht-fixed u32 dense 300000 | rc=0 | cht u32 dense n=300000 queries=150002 wrong=0 search_ns=35.4
+cht-fixed u32 dense 1048576 | rc=0 | cht u32 dense n=1048576 queries=524290 wrong=0 search_ns=28.4
+cht-fixed u32 skewed 300000 | rc=0 | cht u32 skewed n=266535 queries=133269 wrong=0 search_ns=34.8
+cht-fixed u32 skewed 1048576 | rc=0 | cht u32 skewed n=761117 queries=380561 wrong=0 search_ns=33.0
+cht-fixed u32 narrow 300000 | rc=0 | cht u32 narrow n=300000 queries=150002 wrong=0 search_ns=30.2
+cht-fixed u32 narrow 1048576 | rc=0 | cht u32 narrow n=1048576 queries=524290 wrong=0 search_ns=39.5
+cht-fixed u64 uniform 300000 | rc=0 | cht u64 uniform n=300000 queries=150002 wrong=0 search_ns=42.8
+cht-fixed u64 uniform 1048576 | rc=0 | cht u64 uniform n=1048576 queries=524290 wrong=0 search_ns=45.1
+cht-fixed u64 clustered 300000 | rc=0 | cht u64 clustered n=300000 queries=150002 wrong=0 search_ns=60.3
+cht-fixed u64 clustered 1048576 | rc=0 | cht u64 clustered n=1048576 queries=524290 wrong=0 search_ns=48.5
+cht-fixed u64 dense 300000 | rc=0 | cht u64 dense n=300000 queries=150002 wrong=0 search_ns=40.6
+cht-fixed u64 dense 1048576 | rc=0 | cht u64 dense n=1048576 queries=524290 wrong=0 search_ns=45.1
+cht-fixed u64 skewed 300000 | rc=0 | cht u64 skewed n=300000 queries=150002 wrong=0 search_ns=84.0
+cht-fixed u64 skewed 1048576 | rc=0 | cht u64 skewed n=1048576 queries=524290 wrong=0 search_ns=38.0
+cht-fixed u64 narrow 300000 | rc=0 | cht u64 narrow n=300000 queries=150002 wrong=0 search_ns=38.5
+cht-fixed u64 narrow 1048576 | rc=0 | cht u64 narrow n=1048576 queries=524290 wrong=0 search_ns=52.8
+pgm u32 uniform 300000 | not built
+pgm u32 uniform 1048576 | not built
+pgm u32 clustered 300000 | not built
+pgm u32 clustered 1048576 | not built
+pgm u32 dense 300000 | not built
+pgm u32 dense 1048576 | not built
+pgm u32 skewed 300000 | not built
+pgm u32 skewed 1048576 | not built
+pgm u32 narrow 300000 | not built
+pgm u32 narrow 1048576 | not built
+pgm u64 uniform 300000 | not built
+pgm u64 uniform 1048576 | not built
+pgm u64 clustered 300000 | not built
+pgm u64 clustered 1048576 | not built
+pgm u64 dense 300000 | not built
+pgm u64 dense 1048576 | not built
+pgm u64 skewed 300000 | not built
+pgm u64 skewed 1048576 | not built
+pgm u64 narrow 300000 | not built
+pgm u64 narrow 1048576 | not built
+pgm-i128 u32 uniform 300000 | rc=0 | pgm u32 uniform n=299987 queries=149995 wrong=0 search_ns=118.8
+pgm-i128 u32 uniform 1048576 | rc=0 | pgm u32 uniform n=1048457 queries=524231 wrong=0 search_ns=118.7
+pgm-i128 u32 clustered 300000 | rc=0 | pgm u32 clustered n=300000 queries=150002 wrong=0 search_ns=121.7
+pgm-i128 u32 clustered 1048576 | rc=0 | pgm u32 clustered n=1048576 queries=524290 wrong=0 search_ns=115.6
+pgm-i128 u32 dense 300000 | rc=0 | pgm u32 dense n=300000 queries=150002 wrong=0 search_ns=37.1
+pgm-i128 u32 dense 1048576 | rc=0 | pgm u32 dense n=1048576 queries=524290 wrong=0 search_ns=39.9
+pgm-i128 u32 skewed 300000 | rc=0 | pgm u32 skewed n=266535 queries=133269 wrong=0 search_ns=103.8
+pgm-i128 u32 skewed 1048576 | rc=0 | pgm u32 skewed n=761117 queries=380561 wrong=0 search_ns=113.1
+pgm-i128 u32 narrow 300000 | rc=0 | pgm u32 narrow n=300000 queries=150002 wrong=0 search_ns=108.2
+pgm-i128 u32 narrow 1048576 | rc=0 | pgm u32 narrow n=1048576 queries=524290 wrong=0 search_ns=117.7
+pgm-i128 u64 uniform 300000 | rc=0 | pgm u64 uniform n=300000 queries=150002 wrong=0 search_ns=270.6
+pgm-i128 u64 uniform 1048576 | rc=0 | pgm u64 uniform n=1048576 queries=524290 wrong=0 search_ns=236.9
+pgm-i128 u64 clustered 300000 | rc=1 | pgm u64 clustered n=300000 queries=150002 wrong=74980 search_ns=299.7 first: q=3449879521590910114 truth=57000 got=[55967,56001]
+pgm-i128 u64 clustered 1048576 | rc=1 | pgm u64 clustered n=1048576 queries=524290 wrong=262098 search_ns=249.2 first: q=3447419761439095789 truth=217576 got=[216543,216577]
+pgm-i128 u64 dense 300000 | rc=0 | pgm u64 dense n=300000 queries=150002 wrong=0 search_ns=91.5
+pgm-i128 u64 dense 1048576 | rc=0 | pgm u64 dense n=1048576 queries=524290 wrong=0 search_ns=84.9
+pgm-i128 u64 skewed 300000 | rc=0 | pgm u64 skewed n=300000 queries=150002 wrong=0 search_ns=222.9
+pgm-i128 u64 skewed 1048576 | rc=0 | pgm u64 skewed n=1048576 queries=524290 wrong=0 search_ns=372.0
+pgm-i128 u64 narrow 300000 | rc=0 | pgm u64 narrow n=300000 queries=150002 wrong=0 search_ns=259.5
+pgm-i128 u64 narrow 1048576 | rc=0 | pgm u64 narrow n=1048576 queries=524290 wrong=0 search_ns=250.4
+pgm-fixed u32 uniform 300000 | rc=0 | pgm u32 uniform n=299987 queries=149995 wrong=0 search_ns=360.6
+pgm-fixed u32 uniform 1048576 | rc=0 | pgm u32 uniform n=1048457 queries=524231 wrong=0 search_ns=330.9
+pgm-fixed u32 clustered 300000 | rc=0 | pgm u32 clustered n=300000 queries=150002 wrong=0 search_ns=365.9
+pgm-fixed u32 clustered 1048576 | rc=0 | pgm u32 clustered n=1048576 queries=524290 wrong=0 search_ns=367.4
+pgm-fixed u32 dense 300000 | rc=0 | pgm u32 dense n=300000 queries=150002 wrong=0 search_ns=95.7
+pgm-fixed u32 dense 1048576 | rc=0 | pgm u32 dense n=1048576 queries=524290 wrong=0 search_ns=137.9
+pgm-fixed u32 skewed 300000 | rc=0 | pgm u32 skewed n=266535 queries=133269 wrong=0 search_ns=318.1
+pgm-fixed u32 skewed 1048576 | rc=0 | pgm u32 skewed n=761117 queries=380561 wrong=0 search_ns=295.2
+pgm-fixed u32 narrow 300000 | rc=0 | pgm u32 narrow n=300000 queries=150002 wrong=0 search_ns=361.9
+pgm-fixed u32 narrow 1048576 | rc=0 | pgm u32 narrow n=1048576 queries=524290 wrong=0 search_ns=360.9
+pgm-fixed u64 uniform 300000 | rc=0 | pgm u64 uniform n=300000 queries=150002 wrong=0 search_ns=498.8
+pgm-fixed u64 uniform 1048576 | rc=0 | pgm u64 uniform n=1048576 queries=524290 wrong=0 search_ns=705.1
+pgm-fixed u64 clustered 300000 | rc=0 | pgm u64 clustered n=300000 queries=150002 wrong=0 search_ns=464.3
+pgm-fixed u64 clustered 1048576 | rc=0 | pgm u64 clustered n=1048576 queries=524290 wrong=0 search_ns=429.9
+pgm-fixed u64 dense 300000 | rc=0 | pgm u64 dense n=300000 queries=150002 wrong=0 search_ns=142.5
+pgm-fixed u64 dense 1048576 | rc=0 | pgm u64 dense n=1048576 queries=524290 wrong=0 search_ns=163.7
+pgm-fixed u64 skewed 300000 | rc=0 | pgm u64 skewed n=300000 queries=150002 wrong=0 search_ns=512.8
+pgm-fixed u64 skewed 1048576 | rc=0 | pgm u64 skewed n=1048576 queries=524290 wrong=0 search_ns=631.3
+pgm-fixed u64 narrow 300000 | rc=0 | pgm u64 narrow n=300000 queries=150002 wrong=0 search_ns=549.7
+pgm-fixed u64 narrow 1048576 | rc=0 | pgm u64 narrow n=1048576 queries=524290 wrong=0 search_ns=453.0
+alex u32 uniform 300000 | not built
+alex u32 uniform 1048576 | not built
+alex u32 clustered 300000 | not built
+alex u32 clustered 1048576 | not built
+alex u32 dense 300000 | not built
+alex u32 dense 1048576 | not built
+alex u32 skewed 300000 | not built
+alex u32 skewed 1048576 | not built
+alex u32 narrow 300000 | not built
+alex u32 narrow 1048576 | not built
+alex u64 uniform 300000 | not built
+alex u64 uniform 1048576 | not built
+alex u64 clustered 300000 | not built
+alex u64 clustered 1048576 | not built
+alex u64 dense 300000 | not built
+alex u64 dense 1048576 | not built
+alex u64 skewed 300000 | not built
+alex u64 skewed 1048576 | not built
+alex u64 narrow 300000 | not built
+alex u64 narrow 1048576 | not built
+alex-shim u32 uniform 300000 | rc=0 | alex u32 uniform n=299987 queries=149995 wrong=0 search_ns=170.5
+alex-shim u32 uniform 1048576 | rc=0 | alex u32 uniform n=1048457 queries=524231 wrong=0 search_ns=199.1
+alex-shim u32 clustered 300000 | rc=0 | alex u32 clustered n=300000 queries=150002 wrong=0 search_ns=173.9
+alex-shim u32 clustered 1048576 | rc=0 | alex u32 clustered n=1048576 queries=524290 wrong=0 search_ns=166.1
+alex-shim u32 dense 300000 | rc=0 | alex u32 dense n=300000 queries=150002 wrong=0 search_ns=126.8
+alex-shim u32 dense 1048576 | rc=0 | alex u32 dense n=1048576 queries=524290 wrong=0 search_ns=159.0
+alex-shim u32 skewed 300000 | rc=0 | alex u32 skewed n=266535 queries=133269 wrong=0 search_ns=193.5
+alex-shim u32 skewed 1048576 | rc=0 | alex u32 skewed n=761117 queries=380561 wrong=0 search_ns=186.4
+alex-shim u32 narrow 300000 | rc=0 | alex u32 narrow n=300000 queries=150002 wrong=0 search_ns=137.6
+alex-shim u32 narrow 1048576 | rc=0 | alex u32 narrow n=1048576 queries=524290 wrong=0 search_ns=157.6
+alex-shim u64 uniform 300000 | rc=0 | alex u64 uniform n=300000 queries=150002 wrong=0 search_ns=263.8
+alex-shim u64 uniform 1048576 | rc=0 | alex u64 uniform n=1048576 queries=524290 wrong=0 search_ns=385.5
+alex-shim u64 clustered 300000 | rc=0 | alex u64 clustered n=300000 queries=150002 wrong=0 search_ns=343.6
+alex-shim u64 clustered 1048576 | rc=0 | alex u64 clustered n=1048576 queries=524290 wrong=0 search_ns=304.5
+alex-shim u64 dense 300000 | rc=1 | alex u64 dense n=300000 queries=150002 wrong=3100 search_ns=1487.9 first: q=17645966263477666819 truth=19968 got=[22013,22013]
+alex-shim u64 dense 1048576 | rc=0 | alex u64 dense n=1048576 queries=524290 wrong=0 search_ns=1072.3
+alex-shim u64 skewed 300000 | rc=0 | alex u64 skewed n=300000 queries=150002 wrong=0 search_ns=223.0
+alex-shim u64 skewed 1048576 | rc=0 | alex u64 skewed n=1048576 queries=524290 wrong=0 search_ns=234.3
+alex-shim u64 narrow 300000 | rc=0 | alex u64 narrow n=300000 queries=150002 wrong=0 search_ns=247.0
+alex-shim u64 narrow 1048576 | rc=0 | alex u64 narrow n=1048576 queries=524290 wrong=0 search_ns=221.4

@@ -1,0 +1,11 @@
+--- a/include/cht/builder.h	2026-12-03 17:43:26.054418584 -0700
++++ b/include/cht/builder.h	2026-12-03 17:46:43.806650477 -0700
+@@ -98,7 +98,7 @@
+ 
+   static unsigned computeLog(uint64_t n, bool round = false) {
+     assert(n);
+-    return 63 - __builtin_clzl(n) + (round ? ((n & (n - 1)) != 0) : 0);
++    return 63 - __builtin_clzll(n) + (round ? ((n & (n - 1)) != 0) : 0);
+   }
+ 
+   void IncrementTable(KeyType key) {

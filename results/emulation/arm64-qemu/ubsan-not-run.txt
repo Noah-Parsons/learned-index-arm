@@ -1,0 +1,2 @@
+The sanitizer runtime crashes under qemu-aarch64 (every cell, including trivial ones),
+so there are no sanitizer results for 64-bit ARM from emulation. The Raspberry Pi 5 run supplies them.
